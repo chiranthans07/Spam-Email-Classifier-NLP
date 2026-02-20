@@ -20,11 +20,19 @@ SMS Spam Collection Dataset (UCI Machine Learning Repository)
 4. Train model using Multinomial Naive Bayes
 5. Evaluate model using accuracy and classification report
 
-## 🎯 Accuracy
-~95–98%
 
 ## 🚀 How to Run
 1. Install dependencies using:
    pip install -r requirements.txt
 2. Run:
    python spam_classifier.py
+## 📌 Sample Output
+
+Accuracy: ~97%
+
+Example:
+Input: "Congratulations! You won 10k"
+Output: SPAM
+
+Input: "Hey, are we meeting tomorrow?"
+Output: NOT SPAM
